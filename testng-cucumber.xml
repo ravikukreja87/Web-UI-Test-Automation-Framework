@@ -1,0 +1,12 @@
+
+<suite name="Cucumber BDD Suite" parallel="methods" thread-count="8">
+    <test name="BDD Tests">
+        <classes>
+            <class name="runner.CucumberTestNGRunner"/>
+        </classes>
+    </test>
+
+    <listeners>
+        <listener class-name="com.quantumheal.retry.RetryListener"/> <!-- Custom to apply retry to Cucumber -->
+    </listeners>
+</suite>

@@ -1,0 +1,7 @@
+# src/main/resources/application-qa.yml
+base:
+  url: https://www.google.com
+
+browser: chrome
+headless: false
+env: qa

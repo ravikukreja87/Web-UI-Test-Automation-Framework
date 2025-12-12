@@ -1,0 +1,9 @@
+<!-- testng-google.xml -->
+<suite name="Google Search Suite">
+    <test name="Google Tests">
+        <classes>
+            <class name="com.quantumheal.runner.CucumberTestNGRunner"/>
+        </classes>
+    </test>
+    <parameter name="cucumber.filter.tags" value="@google"/>
+</suite>

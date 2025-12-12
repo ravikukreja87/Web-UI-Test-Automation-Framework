@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="QuantumHeal Suite" parallel="methods" thread-count="10">
+    <listeners>
+        <listener class-name="com.quantumheal.listener.AllureTestNGListener"/>
+        <listener class-name="com.quantumheal.listener.ExtentTestNGListener"/>
+        <listener class-name="com.quantumheal.listener.EmailReportListener"/>
+    </listeners>
+
+    <test name="Regression Tests">
+        <classes>
+            <class name="com.quantumheal.tests.LoginTest"/>
+            <class name="com.quantumheal.tests.CheckoutTest"/>
+        </classes>
+    </test>
+</suite>
